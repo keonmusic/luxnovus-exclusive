@@ -137,15 +137,6 @@ h2 {
   font-weight: 500;
   margin: 0;
 }
-.track-meta {
-  font-size: 10px;
-  letter-spacing: 2px;
-  color: var(--blue-dim);
-  text-transform: uppercase;
-  border: 1px solid var(--blue-border);
-  padding: 2px 8px;
-  margin: 0;
-}
 .holo-player {
   display: flex;
   align-items: center;
@@ -239,168 +230,8 @@ footer {
     <p class="section-label">Listen</p>
     <h2>All tracks</h2>
 
-    <div class="track">
-      <div class="track-header">
-        <p class="track-title">Void</p>
-        <p class="track-meta">Exclusive track</p>
-      </div>
-      <div class="holo-player" data-src="https://dl.dropboxusercontent.com/scl/fi/2inp8puzke66t1ylxi5gf/Void.mp3?rlkey=exw5q1vtkouqtjojj1z4rki0l&dl=1">
-        <button class="holo-btn play-btn" aria-label="Play"><svg viewBox="0 0 16 16"><polygon points="3,1 15,8 3,15"/></svg></button>
-        <div class="holo-scrubber-wrap">
-          <div class="holo-waveform"><canvas></canvas><div class="playhead"></div></div>
-          <div class="holo-times"><span class="time-cur">0:00</span><span class="time-total">--:--</span></div>
-        </div>
-        <div class="holo-vol">
-          <svg viewBox="0 0 16 16"><path d="M3 5H0v6h3l5 4V1L3 5zm10.5 3a4.5 4.5 0 0 0-3-4.24v8.48A4.5 4.5 0 0 0 13.5 8z"/></svg>
-          <div class="holo-vol-bar"><div class="holo-vol-fill"></div></div>
-        </div>
-      </div>
-    </div>
+    <div id="track-list"></div>
 
-        <div class="track">
-      <div class="track-header">
-        <p class="track-title">Nest of Monsters</p>
-        <p class="track-meta">Exclusive track</p>
-      </div>
-      <div class="holo-player" data-src="https://dl.dropboxusercontent.com/scl/fi/jlt3poly6l4447us3z71g/Nest-of-Monsters.mp3?rlkey=60j4qo9mrh175908qcyap0etf&dl=1">
-        <button class="holo-btn play-btn" aria-label="Play"><svg viewBox="0 0 16 16"><polygon points="3,1 15,8 3,15"/></svg></button>
-        <div class="holo-scrubber-wrap">
-          <div class="holo-waveform"><canvas></canvas><div class="playhead"></div></div>
-          <div class="holo-times"><span class="time-cur">0:00</span><span class="time-total">--:--</span></div>
-        </div>
-        <div class="holo-vol">
-          <svg viewBox="0 0 16 16"><path d="M3 5H0v6h3l5 4V1L3 5zm10.5 3a4.5 4.5 0 0 0-3-4.24v8.48A4.5 4.5 0 0 0 13.5 8z"/></svg>
-          <div class="holo-vol-bar"><div class="holo-vol-fill"></div></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="track">
-      <div class="track-header">
-        <p class="track-title">Kothari</p>
-        <p class="track-meta">Exclusive track</p>
-      </div>
-      <div class="holo-player" data-src="https://dl.dropboxusercontent.com/scl/fi/ioh1tnlg27czjtox9skk1/Kothari.mp3?rlkey=4s287ipekvnmkbkvqidvri6wa&dl=1">
-        <button class="holo-btn play-btn" aria-label="Play"><svg viewBox="0 0 16 16"><polygon points="3,1 15,8 3,15"/></svg></button>
-        <div class="holo-scrubber-wrap">
-          <div class="holo-waveform"><canvas></canvas><div class="playhead"></div></div>
-          <div class="holo-times"><span class="time-cur">0:00</span><span class="time-total">--:--</span></div>
-        </div>
-        <div class="holo-vol">
-          <svg viewBox="0 0 16 16"><path d="M3 5H0v6h3l5 4V1L3 5zm10.5 3a4.5 4.5 0 0 0-3-4.24v8.48A4.5 4.5 0 0 0 13.5 8z"/></svg>
-          <div class="holo-vol-bar"><div class="holo-vol-fill"></div></div>
-        </div>
-      </div>
-    </div>
-    
-        <div class="track">
-      <div class="track-header">
-        <p class="track-title">[WORK IN PROGRESS] SKETCH</p>
-        <p class="track-meta">Concept track</p>
-      </div>
-      <div class="holo-player" data-src="https://dl.dropboxusercontent.com/scl/fi/vafciif1xcw1m4m8ldj3z/Ashley-s-Theme.mp3?rlkey=tz691t05bcmf5hpdpzoi2dwz8&dl=1">
-        <button class="holo-btn play-btn" aria-label="Play"><svg viewBox="0 0 16 16"><polygon points="3,1 15,8 3,15"/></svg></button>
-        <div class="holo-scrubber-wrap">
-          <div class="holo-waveform"><canvas></canvas><div class="playhead"></div></div>
-          <div class="holo-times"><span class="time-cur">0:00</span><span class="time-total">--:--</span></div>
-        </div>
-        <div class="holo-vol">
-          <svg viewBox="0 0 16 16"><path d="M3 5H0v6h3l5 4V1L3 5zm10.5 3a4.5 4.5 0 0 0-3-4.24v8.48A4.5 4.5 0 0 0 13.5 8z"/></svg>
-          <div class="holo-vol-bar"><div class="holo-vol-fill"></div></div>
-        </div>
-      </div>
-    </div>
-    
-    <div class="track">
-      <div class="track-header">
-        <p class="track-title">The Galaxy Needs You</p>
-        <p class="track-meta">Lux Novus Original Soundtrack</p>
-      </div>
-      <div class="holo-player" data-src="https://dl.dropboxusercontent.com/scl/fi/nhskp7vlhowyufs0hzbkm/The-Galaxy-Needs-You.mp3?rlkey=irdme4g7nbpnbiyctjaaj31ey&dl=1">
-        <button class="holo-btn play-btn" aria-label="Play"><svg viewBox="0 0 16 16"><polygon points="3,1 15,8 3,15"/></svg></button>
-        <div class="holo-scrubber-wrap">
-          <div class="holo-waveform"><canvas></canvas><div class="playhead"></div></div>
-          <div class="holo-times"><span class="time-cur">0:00</span><span class="time-total">--:--</span></div>
-        </div>
-        <div class="holo-vol">
-          <svg viewBox="0 0 16 16"><path d="M3 5H0v6h3l5 4V1L3 5zm10.5 3a4.5 4.5 0 0 0-3-4.24v8.48A4.5 4.5 0 0 0 13.5 8z"/></svg>
-          <div class="holo-vol-bar"><div class="holo-vol-fill"></div></div>
-        </div>
-      </div>
-    </div>
-    
-    <div class="track">
-      <div class="track-header">
-        <p class="track-title">Melgor Monstrosities [WORK IN PROGRESS]</p>
-        <p class="track-meta">Lux Novus Original Soundtrack</p>
-      </div>
-      <div class="holo-player" data-src="https://dl.dropboxusercontent.com/scl/fi/iu5w6e1smhlerxoxptupg/Melgor-Monstrosities.mp3?rlkey=m8gjp8729q6ofjj8begk8dbqo&dl=1">
-        <button class="holo-btn play-btn" aria-label="Play"><svg viewBox="0 0 16 16"><polygon points="3,1 15,8 3,15"/></svg></button>
-        <div class="holo-scrubber-wrap">
-          <div class="holo-waveform"><canvas></canvas><div class="playhead"></div></div>
-          <div class="holo-times"><span class="time-cur">0:00</span><span class="time-total">--:--</span></div>
-        </div>
-        <div class="holo-vol">
-          <svg viewBox="0 0 16 16"><path d="M3 5H0v6h3l5 4V1L3 5zm10.5 3a4.5 4.5 0 0 0-3-4.24v8.48A4.5 4.5 0 0 0 13.5 8z"/></svg>
-          <div class="holo-vol-bar"><div class="holo-vol-fill"></div></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="track">
-      <div class="track-header">
-        <p class="track-title">Adagio for Lux Novus [WORK IN PROGRESS]</p>
-        <p class="track-meta">Lux Novus Original Soundtrack</p>
-      </div>
-      <div class="holo-player" data-src="https://dl.dropboxusercontent.com/scl/fi/udv70655s86x0ggatjt20/Adagio-for-Lux-Novus.mp3?rlkey=8wfvlu9inqc040l7mg1ngobxi&dl=1">
-        <button class="holo-btn play-btn" aria-label="Play"><svg viewBox="0 0 16 16"><polygon points="3,1 15,8 3,15"/></svg></button>
-        <div class="holo-scrubber-wrap">
-          <div class="holo-waveform"><canvas></canvas><div class="playhead"></div></div>
-          <div class="holo-times"><span class="time-cur">0:00</span><span class="time-total">--:--</span></div>
-        </div>
-        <div class="holo-vol">
-          <svg viewBox="0 0 16 16"><path d="M3 5H0v6h3l5 4V1L3 5zm10.5 3a4.5 4.5 0 0 0-3-4.24v8.48A4.5 4.5 0 0 0 13.5 8z"/></svg>
-          <div class="holo-vol-bar"><div class="holo-vol-fill"></div></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="track">
-      <div class="track-header">
-        <p class="track-title">Destiny [WORK IN PROGRESS]</p>
-        <p class="track-meta">Lux Novus Original Soundtrack</p>
-      </div>
-      <div class="holo-player" data-src="https://dl.dropboxusercontent.com/scl/fi/17pdqyka798aj9grpetb0/Destiny.mp3?rlkey=et3cw9fmb19ibah7hs3x4lzss&dl=1">
-        <button class="holo-btn play-btn" aria-label="Play"><svg viewBox="0 0 16 16"><polygon points="3,1 15,8 3,15"/></svg></button>
-        <div class="holo-scrubber-wrap">
-          <div class="holo-waveform"><canvas></canvas><div class="playhead"></div></div>
-          <div class="holo-times"><span class="time-cur">0:00</span><span class="time-total">--:--</span></div>
-        </div>
-        <div class="holo-vol">
-          <svg viewBox="0 0 16 16"><path d="M3 5H0v6h3l5 4V1L3 5zm10.5 3a4.5 4.5 0 0 0-3-4.24v8.48A4.5 4.5 0 0 0 13.5 8z"/></svg>
-          <div class="holo-vol-bar"><div class="holo-vol-fill"></div></div>
-        </div>
-      </div>
-    </div>
-    
-    <div class="track">
-      <div class="track-header">
-        <p class="track-title">No Longer Human [WORK IN PROGRESS]</p>
-        <p class="track-meta">Lux Novus Original Soundtrack</p>
-      </div>
-      <div class="holo-player" data-src="https://dl.dropboxusercontent.com/scl/fi/jf0v668dtp1pvn4dl6k7h/No-Longer-Human.mp3?rlkey=9davarg8xg884ycrqas3iepvp&dl=1">
-        <button class="holo-btn play-btn" aria-label="Play"><svg viewBox="0 0 16 16"><polygon points="3,1 15,8 3,15"/></svg></button>
-        <div class="holo-scrubber-wrap">
-          <div class="holo-waveform"><canvas></canvas><div class="playhead"></div></div>
-          <div class="holo-times"><span class="time-cur">0:00</span><span class="time-total">--:--</span></div>
-        </div>
-        <div class="holo-vol">
-          <svg viewBox="0 0 16 16"><path d="M3 5H0v6h3l5 4V1L3 5zm10.5 3a4.5 4.5 0 0 0-3-4.24v8.48A4.5 4.5 0 0 0 13.5 8z"/></svg>
-          <div class="holo-vol-bar"><div class="holo-vol-fill"></div></div>
-        </div>
-      </div>
-    </div>
-    
   </div>
 </section>
 
@@ -473,12 +304,45 @@ async function loadWaveform(src) {
 const playIcon = `<svg viewBox="0 0 16 16"><polygon points="3,1 15,8 3,15"/></svg>`;
 const pauseIcon = `<svg viewBox="0 0 16 16"><rect x="2" y="1" width="4" height="14"/><rect x="10" y="1" width="4" height="14"/></svg>`;
 
-document.querySelectorAll('.holo-player').forEach(async player => {
-  // Cache-buster: appends a fresh timestamp on every load so browsers/CDNs
-  // don't serve a stale cached copy after a Dropbox file gets overwritten.
-  const baseSrc = player.dataset.src;
-  const src = baseSrc + (baseSrc.includes('?') ? '&' : '?') + 'cb=' + Date.now();
+// ── TRACK LIST ──
+// Every track comes from listen's library.json, so this page always matches listen.
+// To add, rename or reorder a track, edit that file; only each track's title and link are used here.
+const LIBRARY_URL = 'https://listen.rogueindustries.au/library.json';
+// Dropbox share links (www.dropbox.com/...) are turned into direct-play links here.
+const direct = u => {
+  try {
+    const x = new URL(u, location.href);
+    if (x.hostname === 'dropbox.com' || x.hostname === 'www.dropbox.com') x.hostname = 'dl.dropboxusercontent.com';
+    else if (!/(^|\.)dropboxusercontent\.com$/.test(x.hostname)) return u;
+    x.searchParams.delete('raw');
+    x.searchParams.set('dl', '1');
+    // cache-buster so an overwritten Dropbox file isn't served stale
+    x.searchParams.set('cb', Date.now());
+    return x.href;
+  } catch (e) { return u; }
+};
 
+function buildTrack(t) {
+  const el = document.createElement('div');
+  el.className = 'track';
+  el.innerHTML = `
+    <div class="track-header"><p class="track-title"></p></div>
+    <div class="holo-player">
+      <button class="holo-btn play-btn" aria-label="Play">${playIcon}</button>
+      <div class="holo-scrubber-wrap">
+        <div class="holo-waveform"><canvas></canvas><div class="playhead"></div></div>
+        <div class="holo-times"><span class="time-cur">0:00</span><span class="time-total">--:--</span></div>
+      </div>
+      <div class="holo-vol">
+        <svg viewBox="0 0 16 16"><path d="M3 5H0v6h3l5 4V1L3 5zm10.5 3a4.5 4.5 0 0 0-3-4.24v8.48A4.5 4.5 0 0 0 13.5 8z"/></svg>
+        <div class="holo-vol-bar"><div class="holo-vol-fill"></div></div>
+      </div>
+    </div>`;
+  el.querySelector('.track-title').textContent = t.title || 'Untitled';
+  return el;
+}
+
+async function initPlayer(player, src) {
   const audio = new Audio(src);
   const btn = player.querySelector('.play-btn');
   const waveWrap = player.querySelector('.holo-waveform');
@@ -493,11 +357,6 @@ document.querySelectorAll('.holo-player').forEach(async player => {
 
   let peaks = new Array(BAR_COUNT).fill(0.15);
   drawWaveform(canvas, peaks, 0);
-
-  try {
-    peaks = await loadWaveform(src);
-    drawWaveform(canvas, peaks, 0);
-  } catch(e) {}
 
   audio.addEventListener('loadedmetadata', () => { total.textContent = fmt(audio.duration); });
   audio.addEventListener('timeupdate', () => {
@@ -545,7 +404,33 @@ document.querySelectorAll('.holo-player').forEach(async player => {
     const p = audio.duration ? audio.currentTime / audio.duration : 0;
     drawWaveform(canvas, peaks, p);
   });
-});
+
+  try {
+    peaks = await loadWaveform(src);
+    drawWaveform(canvas, peaks, 0);
+  } catch (e) {}
+}
+
+async function loadTracks() {
+  const mount = document.getElementById('track-list');
+  let tracks;
+  try {
+    const r = await fetch(LIBRARY_URL, { cache: 'no-cache' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const lib = await r.json();
+    tracks = Object.values(lib.tracks || {})
+      .filter(t => t && t.url)
+      .map(t => ({ title: t.title, url: new URL(t.url, LIBRARY_URL).href }));
+  } catch (e) {
+    console.error(e);
+    mount.textContent = 'Couldn’t load the track list.';
+    return;
+  }
+  const els = tracks.map(buildTrack);
+  mount.replaceWith(...els);
+  els.forEach((el, i) => initPlayer(el.querySelector('.holo-player'), direct(tracks[i].url)));
+}
+loadTracks();
 </script>
 
 </body>
